@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-obsidian: #090807;
+  --color-ebony: #13100D;
+  --color-ebony-elevated: #1A1611;
+  --color-gold: #D4AF37;
+  --color-gold-light: #EBD282;
+  --color-gold-muted: #9E802A;
+  --color-ivory: #F5EFE6;
+  --color-sand: #B7AC9A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #090807;
+    color: #F5EFE6;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+}
+
+/* Subtle royal gold gradient text for hero emblem accents */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F6E29B 0%, #D4AF37 48%, #B38728 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hairline gold divider */
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 175, 55, 0.35) 20%,
+    rgba(235, 210, 130, 0.65) 50%,
+    rgba(212, 175, 55, 0.35) 80%,
+    transparent 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

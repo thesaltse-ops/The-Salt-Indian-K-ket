@@ -1,0 +1,6 @@
+{
+  "name": "The Salt",
+  "description": "The Salt — Indisk restaurang & juice bar. Kunglig indisk matlagning, tandoori från lerugn, bengaliska specialiteter och vardagslunch i svart och guld.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
